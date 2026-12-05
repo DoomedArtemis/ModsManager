@@ -1,7 +1,10 @@
 # Shared, verified mappings from loader mod IDs to hosting projects.
 # These are project identities, not dependency release versions.
-# Verified 2026-11-19 against the Modrinth API and CurseForge project pages.
 @{
+    artemiscore = @{
+        Name = 'Artemis'' Core'
+        CurseForge = @{ Slug = 'artemis-core'; ProjectId = '1849428'; Url = 'https://www.curseforge.com/minecraft/mc-mods/artemis-core' }
+    }
     'fabric-api' = @{
         Name = 'Fabric API'
         Modrinth = @{ ProjectId = 'P7dR8mSH'; Url = 'https://modrinth.com/mod/fabric-api' }

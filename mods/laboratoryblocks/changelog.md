@@ -1,5 +1,12 @@
 # Laboratory Blocks changelog
 
+## 1.1
+
+## Added
+
+- Added an in-game guidebook that introduces the mod’s features and showcases its blocks. The guidebook runs on Artemis Core.
+- Added Artemis Core as a required dependency.
+
 ## 1.0
 
 ## Added
